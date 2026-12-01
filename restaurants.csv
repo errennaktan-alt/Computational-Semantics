@@ -1,0 +1,31 @@
+brand,tier,tier_label,cuisine
+Burger King,1,Low,burger
+McDonald's,1,Low,burger
+KFC,1,Low,chicken
+Subway,1,Low,sandwich
+Taco Bell,1,Low,mexican
+Domino's,1,Low,pizza
+Little Caesars,1,Low,pizza
+Popeyes,1,Low,chicken
+Wendy's,1,Low,burger
+sweetgreen,1,Low,salad
+P.F. Chang's,2,Mid,asian
+Red Lobster,2,Mid,seafood
+Olive Garden,2,Mid,italian
+Texas Roadhouse,2,Mid,steak
+Outback Steakhouse,2,Mid,steak
+LongHorn Steakhouse,2,Mid,steak
+The Cheesecake Factory,2,Mid,american
+Chili's,2,Mid,american
+Yard House,2,Mid,american
+BJ's Restaurant & Brewhouse,2,Mid,american
+Fleming's,3,High,steak
+Morton's,3,High,steak
+The Capital Grille,3,High,steak
+STK Steakhouse,3,High,steak
+Nobu,3,High,japanese
+Fogo de Chão,3,High,steak
+Del Frisco's,3,High,steak
+Mastro's,3,High,steak
+The Oceanaire Seafood Room,3,High,seafood
+Hakkasan,3,High,asian
